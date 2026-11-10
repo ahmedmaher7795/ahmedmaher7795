@@ -5,7 +5,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Web Developer | WordPress | Duda | SEO
 -----------------------------------------
 
-Web Specialist with over 2+ years of hands-on experience building, managing, and maintaining responsive
+Web Specialist with over 3+ years of hands-on experience building, managing, and maintaining responsive
 
 websites using Duda, WordPress, and Squarespace. Experienced in agency environments, delivering client
 
