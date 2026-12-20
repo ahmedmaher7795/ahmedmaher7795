@@ -1,61 +1,37 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Ahmed Maher
+# Ahmed Maher
 
-===================================================================================
+## WordPress & Duda Developer | Technical SEO Specialist
 
-Web Developer | WordPress | Duda | SEO
------------------------------------------
+I build, speed up, and maintain WordPress and Duda websites for agencies and businesses, in Arabic and English with full RTL support.
 
-Web Specialist with over 3+ years of hands-on experience building, managing, and maintaining responsive
+**250+ live client websites managed | 15+ websites and landing pages built | PageSpeed improvements up to 30%**
 
-websites using Duda, WordPress, and Squarespace. Experienced in agency environments, delivering client
+At THE-ICONCEPTS, a California agency, I managed 250+ live WordPress and Duda client sites for US clients, built 15+ new sites and landing pages, and handled updates, security, troubleshooting, performance, and technical SEO across the full portfolio. Since March 2025 I have worked freelance for US clients as a WordPress Developer and Website Consultant.
 
-ready websites, implementing on-page SEO best practices, improving performance, and managing ongoing
+## Selected work
 
-updates for high-volume client sites. Strong attention to detail and comfortable working remotely with cross
+- **Logisty** - bilingual Arabic/English WordPress site built from scratch, including brand identity, content, and SEO. PageSpeed desktop: 93 Performance, 92 Accessibility, 100 Best Practices, 92 SEO. [logisty.net](https://logisty.net)
+- **SmileCare Dental Clinic** - custom-coded WordPress site (PHP, HTML, CSS, vanilla JavaScript) with an appointment-request system, admin review, nonce, honeypot, and rate limiting. [Repository](https://github.com/ahmedmaher7795/smilecare-dental-clinic)
+- **EgyTalent** - three-page conversion funnel.
+- **Six Duda client projects** contributed to across real estate, wellness, chiropractic, window tinting, and product showcase sites. [Case studies](https://ahmed-tech-eg-portfolio.pages.dev/en/projects/)
 
-functional teams.
+## What I do
 
-* 🌍  I'm based in Egypt
-* 🖥️  See my portfolio at : "https://live-ahmed-tech-eg.pantheonsite.io/"
-* ✉️  You can contact me at mailto:ahmedmaher88103@gmail.com
-* 🧠  I'm currently learning Automation
-* 👥  I'm open to collaborating on web development and website optimization projects
+- WordPress and Duda development: responsive sites, landing pages, custom and child themes, design-to-code
+- Website maintenance at agency scale: updates, bug fixes, security, hosting, DNS, SSL, migrations
+- Performance: Core Web Vitals and PageSpeed with Lighthouse and Chrome DevTools
+- Technical and on-page SEO: metadata, schema markup, internal linking, Google Search Console, GA4
+- Bilingual Arabic/English and RTL websites
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a><a href="https://squarespace.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/squarespace-colored.svg" alt="Squarespace" title="Squarespace" width="36" height="36" /></a><a href="https://webflow.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webflow-colored.svg" alt="Webflow" title="Webflow" width="36" height="36" /></a><a href="https://framer.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/framer-colored.svg" alt="Framer" title="Framer" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
-</p>
+## Tools
 
-### Socials
+WordPress, Elementor, Duda, HTML5, CSS3, JavaScript, PHP, Figma, Canva, Rank Math, Yoast, n8n, Zapier
 
-<p align="left">
-  <a href="https://github.com/ahmedmaher7795" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" />
-    </picture>
-  </a>
+## Links
 
-  <a href="https://www.linkedin.com/in/ahmed-maher7/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" />
-    </picture>
-  </a>
+- Portfolio: https://ahmed-tech-eg-portfolio.pages.dev/en/
+- LinkedIn: https://www.linkedin.com/in/ahmed-maher7/
+- Email: ahmedmaher88103@gmail.com
+- WhatsApp: +201066050658
 
-  <a href="https://www.facebook.com/ahmed.maher.167866" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" />
-    </picture>
-  </a>
-</p>
-
-
-### What I bring to teams
-- Fast delivery in agency environments
-- Clean, responsive, client-ready websites
-- Strong communication in remote teams
-- SEO & performance-focused mindset
+Based in Mohandessin, Giza, Egypt. Open to full-time remote roles with agencies and businesses in the US, UK, and the Gulf, and ready to start immediately.
